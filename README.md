@@ -22,4 +22,10 @@ npx serve .
 
 - `index.html` — contenido de la página
 - `styles.css` — estilos y diseño navideño
-- `script.js` — filtros de participantes y efecto de nieve
+- `script.js` — filtros de participantes, efecto de nieve y contador de visitantes
+
+## 👁 Contador de visitantes
+
+- **Worker:** `bazar-contador` (Cloudflare Workers) en `https://bazar-contador.matrixpaginas.workers.dev/`
+- **Almacenamiento:** namespace KV `bazar-contador`
+- Cuenta una vez por navegador (localStorage); usa `?action=increment` para sumar

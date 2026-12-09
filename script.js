@@ -1,3 +1,31 @@
+// ---------- Contador de visitantes ----------
+const counterEl = document.getElementById("contador-visitas");
+const COUNTER_API = "https://bazar-contador.matrixpaginas.workers.dev/";
+
+async function loadCounter(increment) {
+  if (!counterEl) return;
+  try {
+    const res = await fetch(COUNTER_API + (increment ? "?action=increment" : ""), { cache: "no-store" });
+    const data = await res.json();
+    counterEl.textContent = Number(data.visits).toLocaleString("es-VE");
+  } catch (e) {
+    counterEl.textContent = "—";
+  }
+}
+
+// Cuenta una sola vez por navegador (no en cada recarga)
+const VISIT_KEY = "bazar_visit_counted_v1";
+try {
+  if (!localStorage.getItem(VISIT_KEY)) {
+    localStorage.setItem(VISIT_KEY, "1");
+    loadCounter(true);
+  } else {
+    loadCounter(false);
+  }
+} catch (e) {
+  loadCounter(true);
+}
+
 // ---------- Filtros de participantes ----------
 const filters = document.getElementById("filters");
 const cards = Array.from(document.querySelectorAll("#grid .card"));

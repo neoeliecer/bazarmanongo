@@ -258,6 +258,12 @@ a { color: inherit; }
   padding: 2rem 1rem;
   font-size: 0.92rem;
 }
+.footer__counter {
+  font-size: 1.05rem;
+  margin-bottom: 0.9rem;
+  color: var(--oro);
+}
+.footer__counter strong { font-size: 1.3rem; letter-spacing: 1px; }
 .footer__small { margin-top: 0.5rem; opacity: 0.65; font-size: 0.82rem; }
 
 /* ---------- Responsive ---------- */
