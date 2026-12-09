@@ -4,7 +4,8 @@ Página web del **Gran Bazar Navideño de Mañongo**, una iniciativa de los veci
 
 ## 📌 Información del evento
 
-- **Inauguración:** jueves 3 de diciembre, 10 am – 6 pm
+- **Horario:** jueves a sábado 3 pm – 9 pm · domingo 10 am – 4 pm
+- **Inauguración:** jueves 3 de diciembre (3 pm – 9 pm)
 - **Duración:** 6 semanas (3 dic → 8 de enero)
 - **Ubicación:** Área Verde Palma Real (Ref: Los Gochos), Mañongo, Valencia, Carabobo
 - **Coordenadas:** 10.242761, -67.998397
