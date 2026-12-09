@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gran Bazar Navideño • Mañongo</title>
+  <meta name="description" content="Gran Bazar Navideño de Mañongo. Iniciativa de vecinos de Mañongo para compartir sus emprendimientos con la comunidad. Jueves 3 de diciembre, 10am a 6pm, Área Verde Palma Real." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <span class="topbar__brand">🎄 Gran Bazar Navideño • Mañongo</span>
+      <nav class="topbar__nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#fechas">Fechas</a>
+        <a href="#participantes">Participantes</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__snow" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Comunidad Mañongo • Valencia, Carabobo</p>
+      <h1 class="hero__title">Gran Bazar<br />Navideño de Mañongo</h1>
+      <p class="hero__subtitle">
+        Una iniciativa de los vecinos de Mañongo para compartir sus emprendimientos
+        con la comunidad. 🎁 ¡Habrá muchas sorpresas preparadas!
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#participantes">Ver participantes</a>
+        <a class="btn btn--ghost" href="#ubicacion">Cómo llegar</a>
+      </div>
+
+      <div class="hero__cards">
+        <div class="info-card">
+          <span class="info-card__icon">🗓️</span>
+          <div>
+            <strong>Inauguración</strong>
+            <p>Jueves 3 de diciembre<br />10 am – 6 pm</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-card__icon">📍</span>
+          <div>
+            <strong>Ubicación</strong>
+            <p>Área Verde Palma Real<br />(Ref: Los Gochos)</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-card__icon">🛍️</span>
+          <div>
+            <strong>Lo que encontrarás</strong>
+            <p>Ropa, adornos, dulces,<br />velas, accesorios y más</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRASE -->
+  <section class="banner">
+    <p class="banner__text">“Serán 6 semanas donde podrás venir y comprar eso que estás buscando... ¡Te esperamos!”</p>
+  </section>
+
+  <!-- FECHAS -->
+  <section class="section" id="fechas">
+    <div class="section__head">
+      <h2>📅 Calendario del bazar</h2>
+      <p>De <strong>10 am a 6 pm</strong> en cada jornada. ¡Cada semana hay nuevas sorpresas!</p>
+    </div>
+
+    <div class="weeks">
+      <article class="week week--highlight">
+        <span class="week__badge">1era. Semana</span>
+        <h3>Jueves 3 → Domingo 6</h3>
+        <p>Diciembre</p>
+      </article>
+      <article class="week">
+        <span class="week__badge">2da. Semana</span>
+        <h3>Jueves 9 → Domingo 13</h3>
+        <p>Diciembre</p>
+      </article>
+      <article class="week">
+        <span class="week__badge">3era. Semana</span>
+        <h3>Jueves 16 → Domingo 20</h3>
+        <p>Diciembre</p>
+      </article>
+      <article class="week">
+        <span class="week__badge">4ta. Semana</span>
+        <h3>Lunes 21 → Jueves 24</h3>
+        <p>Diciembre</p>
+      </article>
+      <article class="week">
+        <span class="week__badge">5ta. Semana</span>
+        <h3>Lunes 28 → Jueves 31</h3>
+        <p>Diciembre</p>
+      </article>
+      <article class="week">
+        <span class="week__badge">6ta. Semana</span>
+        <h3>Lunes 4 → Viernes 8</h3>
+        <p>Enero</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PARTICIPANTES -->
+  <section class="section section--alt" id="participantes">
+    <div class="section__head">
+      <h2>🤝 Emprendimientos vecinales</h2>
+      <p>28 emprendedoras y emprendedores de Mañongo compartiendo lo suyo con la comunidad.</p>
+      <div class="filters" id="filters">
+        <button class="chip chip--active" data-filter="todos">Todos</button>
+        <button class="chip" data-filter="ropa">Ropa &amp; accesorios</button>
+        <button class="chip" data-filter="dulces">Dulces &amp; comida</button>
+        <button class="chip" data-filter="hogar">Hogar &amp; aromas</button>
+        <button class="chip" data-filter="otros">Otros</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <!-- 1 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">1</span>
+        <h3>Nohelia</h3>
+        <p>Ropa y accesorios dama</p>
+      </article>
+      <!-- 2 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">2</span>
+        <h3>Miguelina</h3>
+        <p>Ropa, accesorios y juguetes</p>
+      </article>
+      <!-- 3 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">3</span>
+        <h3>Jesús Rodríguez</h3>
+        <p>Ropa infantil</p>
+      </article>
+      <!-- 4 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">4</span>
+        <h3>Carola Román</h3>
+        <p>Velas y jabones</p>
+      </article>
+      <!-- 5 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">5</span>
+        <h3>Daviany Hoyer</h3>
+        <p>Mentol natural y ropa</p>
+      </article>
+      <!-- 6 -->
+      <article class="card" data-cat="otros">
+        <span class="card__num">6</span>
+        <h3>Yusmary</h3>
+        <p>Artículos para mascotas</p>
+      </article>
+      <!-- 7 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">7</span>
+        <h3>Carmen Hermoso</h3>
+        <p>Accesorios Disney</p>
+      </article>
+      <!-- 8 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">8</span>
+        <h3>Karina Sifontes</h3>
+        <p>Ropa, electrodomésticos y otros</p>
+      </article>
+      <!-- 9 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">9</span>
+        <h3>Maryoris Díaz</h3>
+        <p>Velas, jabones y algo más</p>
+      </article>
+      <!-- 10 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">10</span>
+        <h3>Darliana Rodríguez</h3>
+        <p>Casita de jengibre</p>
+      </article>
+      <!-- 11 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">11</span>
+        <h3>Anyela Ruiz</h3>
+        <p>Ropa, accesorios y carteras</p>
+      </article>
+      <!-- 12 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">12</span>
+        <h3>América Lugo</h3>
+        <p>Tortas y galletas</p>
+      </article>
+      <!-- 13 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">13</span>
+        <h3>Zaida Otaiza</h3>
+        <p>Bisutería y velas</p>
+      </article>
+      <!-- 14 -->
+      <article class="card" data-cat="otros">
+        <span class="card__num">14</span>
+        <h3>Viviam</h3>
+        <p>Vasos térmicos y huesitos caninos</p>
+      </article>
+      <!-- 15 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">15</span>
+        <h3>Carla Montero</h3>
+        <p>Muñecas artesanales</p>
+      </article>
+      <!-- 16 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">16</span>
+        <h3>Mirna Estrada</h3>
+        <p>Dulces navideños</p>
+      </article>
+      <!-- 17 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">17</span>
+        <h3>Andrea Montoya</h3>
+        <p>Dulces y yogurt</p>
+      </article>
+      <!-- 18 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">18</span>
+        <h3>Allisson Lozada</h3>
+        <p>Llaveros, dulces y ponche crema</p>
+      </article>
+      <!-- 19 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">19</span>
+        <h3>Miriam Estrada</h3>
+        <p>Ropa, adornos y utensilios</p>
+      </article>
+      <!-- 20 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">20</span>
+        <h3>Alexandra Betancourt</h3>
+        <p>Jabón de glicerina y piezas en resina</p>
+      </article>
+      <!-- 21 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">21</span>
+        <h3>Xamira</h3>
+        <p>Pan jamón, tortas y pernil</p>
+      </article>
+      <!-- 22 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">22</span>
+        <h3>Fabiana Fernández</h3>
+        <p>Accesorios y carteras</p>
+      </article>
+      <!-- 23 -->
+      <article class="card" data-cat="hogar">
+        <span class="card__num">23</span>
+        <h3>Xiomara Espinoza</h3>
+        <p>Rena Ware</p>
+      </article>
+      <!-- 24 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">24</span>
+        <h3>Misay Ávila</h3>
+        <p>Donas, bisutería y velas</p>
+      </article>
+      <!-- 25 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">25</span>
+        <h3>Gaudy Maldonado</h3>
+        <p>Ropa usada infantil y bisutería</p>
+      </article>
+      <!-- 26 -->
+      <article class="card" data-cat="ropa">
+        <span class="card__num">26</span>
+        <h3>Dubrazca</h3>
+        <p>Ropa y accesorios</p>
+      </article>
+      <!-- 27 -->
+      <article class="card" data-cat="otros">
+        <span class="card__num">27</span>
+        <h3>Diego Rodríguez</h3>
+        <p>Material POP</p>
+      </article>
+      <!-- 28 -->
+      <article class="card" data-cat="dulces">
+        <span class="card__num">28</span>
+        <h3>Eliecer Rojas</h3>
+        <p>Tortas saludables</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section class="section" id="ubicacion">
+    <div class="section__head">
+      <h2>📍 Ubicación</h2>
+      <p>Mañongo, Valencia, Carabobo — zona verde de Palma Real (Ref: Los Gochos)</p>
+    </div>
+
+    <div class="location">
+      <div class="location__info">
+        <h3>Área Verde Palma Real</h3>
+        <ul>
+          <li>🗓️ <strong>Inauguración:</strong> jueves 3 de diciembre</li>
+          <li>⏰ <strong>Horario:</strong> 10 am a 6 pm</li>
+          <li>🌐 <strong>Coordenadas:</strong> 10.242761, -67.998397</li>
+        </ul>
+        <a class="btn btn--primary"
+           href="https://www.google.com/maps?q=10.24276131115084,-67.99839735804913"
+           target="_blank" rel="noopener noreferrer">
+          Abrir en Google Maps 🗺️
+        </a>
+      </div>
+      <div class="location__map">
+        <iframe
+          title="Mapa Gran Bazar Navideño Mañongo"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-68.0084%2C10.2377%2C-67.9884%2C10.2478&amp;layer=mapnik&amp;marker=10.24276131115084%2C-67.99839735804913"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="closing">
+    <div class="closing__inner">
+      <h2>TE ESPERAMOS</h2>
+      <p>Comunidad • 🎄 Gran Bazar Navideño • Mañongo</p>
+      <a class="btn btn--light" href="#participantes">Conoce a nuestros emprendedores</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🎄 Gran Bazar Navideño de Mañongo — Iniciativa de los vecinos de Mañongo para compartir sus emprendimientos con la comunidad.</p>
+    <p class="footer__small">Mañongo, Valencia, Carabobo, Venezuela</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
