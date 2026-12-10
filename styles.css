@@ -217,6 +217,16 @@ a { color: inherit; }
 }
 .card h3 { font-size: 1.35rem; color: var(--verde-oscuro); margin-bottom: 0.3rem; }
 .card p { font-size: 0.94rem; color: var(--gris); }
+.card__ig { display: flex; flex-direction: column; gap: 0.25rem; margin-top: 0.7rem; }
+.card__ig a {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--rojo);
+  text-decoration: none;
+  width: fit-content;
+  border-bottom: 1px dashed rgba(179, 32, 44, 0.5);
+}
+.card__ig a:hover { color: var(--rojo-oscuro); border-bottom-style: solid; }
 .card.is-hidden { display: none; }
 
 /* ---------- Ubicación ---------- */
