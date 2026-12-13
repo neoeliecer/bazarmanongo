@@ -281,6 +281,59 @@ a { color: inherit; }
 .closing__inner h2 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: 3px; }
 .closing__inner p { margin: 0.6rem 0 1.6rem; opacity: 0.92; }
 
+/* ---------- Compartir / QR ---------- */
+.share {
+  background: #fff;
+  border-top: 4px solid var(--rojo);
+  padding: 3rem 1rem;
+}
+.share__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+.share__text h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--rojo-oscuro); }
+.share__text p { color: var(--gris); margin: 0.7rem 0 1rem; max-width: 520px; }
+.share__link {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--verde-oscuro);
+  background: #eef6f0;
+  border: 2px dashed var(--verde);
+  border-radius: 12px;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  margin-bottom: 1.2rem;
+}
+.share__btns { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+.btn--ghost-dark {
+  background: transparent;
+  color: var(--verde-oscuro);
+  border: 2px solid var(--verde);
+}
+.share__qr {
+  justify-self: center;
+  text-align: center;
+  background: var(--crema);
+  border-radius: 20px;
+  padding: 1.2rem;
+  box-shadow: var(--sombra);
+}
+.share__qr img { display: block; width: 240px; height: 240px; margin: 0 auto; }
+.share__qr span {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gris);
+}
+
 /* ---------- Footer ---------- */
 .footer {
   background: #1b140e;
@@ -300,6 +353,8 @@ a { color: inherit; }
 /* ---------- Responsive ---------- */
 @media (max-width: 760px) {
   .location { grid-template-columns: 1fr; }
+  .share__inner { grid-template-columns: 1fr; }
+  .share__qr { justify-self: stretch; }
   .topbar__nav { gap: 0.8rem; }
   .hero { padding-top: 3rem; }
 }

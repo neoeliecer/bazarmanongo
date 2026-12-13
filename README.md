@@ -18,11 +18,24 @@ Abre `index.html` en tu navegador, o sirve la carpeta con cualquier servidor est
 npx serve .
 ```
 
+## 📲 Código QR
+
+- El archivo `qr.png` apunta a `https://bazarmanongo.pages.dev` y se muestra en la sección **Compartir** de la página.
+- Para regenerarlo (por ejemplo, si cambia el dominio):
+
+```bash
+node scripts/generate-qr.js https://nuevo-dominio.pages.dev
+```
+
+- Para imprimirlo en afiches o volantes: descárgalo desde el botón "Descargar QR" o usa el archivo `qr.png` (592×592 px).
+
 ## 📁 Estructura
 
 - `index.html` — contenido de la página
 - `styles.css` — estilos y diseño navideño
 - `script.js` — filtros de participantes, efecto de nieve y contador de visitantes
+- `qr.png` — código QR de la página (sección Compartir)
+- `scripts/generate-qr.js` — regenera el QR
 
 ## 👁 Contador de visitantes
 
