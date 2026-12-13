@@ -40,7 +40,8 @@ if (filters) {
 
     const filter = btn.dataset.filter;
     cards.forEach((card) => {
-      const show = filter === "todos" || card.dataset.cat === filter;
+      const cats = (card.dataset.cat || "").split(/\s+/);
+      const show = filter === "todos" || cats.includes(filter);
       card.classList.toggle("is-hidden", !show);
     });
   });
